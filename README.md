@@ -12,7 +12,6 @@ Ride-hailing companies need to monitor bookings, cancellations, customer demand,
 
 * Power BI
 * Excel
-* SQL (if applicable)
 
 ## Dashboard Features
 
